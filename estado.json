@@ -895,9 +895,15 @@
     "19672",
     "19678",
     "19670",
-    "19669"
+    "19669",
+    "19687",
+    "19686",
+    "19685",
+    "19684",
+    "19683",
+    "19682"
   ],
-  "ultima_execucao": "2026-12-16T08:40:06.432Z",
+  "ultima_execucao": "2026-12-17T08:40:37.647Z",
   "ultimo_status": {
     "status": "source_blocked",
     "detalhe": "ALE-RR/SAPL retornou 403 Forbidden para a API publica; sem alerta novo ate a fonte voltar.",
